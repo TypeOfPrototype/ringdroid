@@ -269,18 +269,18 @@ public class RingdroidSelectActivity
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-        switch (item.getItemId()) {
-        case R.id.action_about:
+        int id_271 = item.getItemId();
+        if (id_271 == R.id.action_about) {
             RingdroidEditActivity.onAbout(this);
             return true;
-        case R.id.action_record:
+        } else if (id_271 == R.id.action_record) {
             onRecord();
             return true;
-        case R.id.action_show_all_audio:
+        } else if (id_271 == R.id.action_show_all_audio) {
             mShowAll = true;
             refreshListView();
             return true;
-        default:
+        } else {
             return false;
         }
     }

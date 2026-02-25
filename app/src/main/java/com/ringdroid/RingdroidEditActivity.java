@@ -277,19 +277,19 @@ public class RingdroidEditActivity extends Activity
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-        switch (item.getItemId()) {
-        case R.id.action_save:
+        int id_279 = item.getItemId();
+        if (id_279 == R.id.action_save) {
             onSave();
             return true;
-        case R.id.action_reset:
+        } else if (id_279 == R.id.action_reset) {
             resetPositions();
             mOffsetGoal = 0;
             updateDisplay();
             return true;
-        case R.id.action_about:
+        } else if (id_279 == R.id.action_about) {
             onAbout(this);
             return true;
-        default:
+        } else {
             return false;
         }
     }
@@ -1456,8 +1456,8 @@ public class RingdroidEditActivity extends Activity
         final Handler handler = new Handler() {
                 public void handleMessage(Message response) {
                     int actionId = response.arg1;
-                    switch (actionId) {
-                    case R.id.button_make_default:
+                    int id_1458 = actionId;
+                    if (id_1458 == R.id.button_make_default) {
                         RingtoneManager.setActualDefaultRingtoneUri(
                             RingdroidEditActivity.this,
                             RingtoneManager.TYPE_RINGTONE,
@@ -1468,14 +1468,10 @@ public class RingdroidEditActivity extends Activity
                             Toast.LENGTH_SHORT)
                             .show();
                         finish();
-                        break;
-                    case R.id.button_choose_contact:
+                    } else if (id_1458 == R.id.button_choose_contact) {
                         chooseContactForRingtone(newUri);
-                        break;
-                    default:
-                    case R.id.button_do_nothing:
+                    } else {
                         finish();
-                        break;
                     }
                 }
             };
