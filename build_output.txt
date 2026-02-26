@@ -1,0 +1,103 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:packageDebugResources UP-TO-DATE
+> Task :app:parseDebugLocalResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :app:processDebugMainManifest UP-TO-DATE
+> Task :app:processDebugManifest UP-TO-DATE
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+> Task :app:processDebugResources UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :app:mergeDebugNativeLibs NO-SOURCE
+> Task :app:stripDebugDebugSymbols NO-SOURCE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :app:kspDebugKotlin
+
+> Task :app:compileDebugKotlin
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:65:34 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:68:31 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:70:26 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:79:28 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaFormat
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:80:13 Variable 'durationUs' is never used
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:80:32 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaFormat
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:82:26 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaFormat
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:85:14 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:89:33 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:89:36 'getter for inputBuffers: Array<(out) ByteBuffer!>' is deprecated. Deprecated in Java
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:90:34 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:90:37 'getter for outputBuffers: Array<(out) ByteBuffer!>' is deprecated. Deprecated in Java
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:104:53 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:105:48 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:108:26 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:113:49 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:114:26 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:115:30 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:119:38 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaExtractor
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:120:29 The value 'null' assigned to 'var extractor: MediaExtractor? defined in com.ringdroidNG.soundfile.SoundFile.ReadFile' is never used
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:121:34 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:122:34 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:123:29 The value 'null' assigned to 'var codec: MediaCodec? defined in com.ringdroidNG.soundfile.SoundFile.ReadFile' is never used
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:130:42 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:143:22 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:148:56 'INFO_OUTPUT_BUFFERS_CHANGED: Int' is deprecated. Deprecated in Java
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:149:38 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:149:41 'getOutputBuffers(): Array<(out) ByteBuffer!>' is deprecated. Deprecated in Java
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:167:19 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaFormat
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:168:33 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaFormat
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:175:14 Unnecessary non-null assertion (!!) on a non-null receiver of type MediaCodec
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/SoundFile.kt:253:26 Type mismatch: inferred type is String? but String was expected
+w: file:///app/app/src/main/java/com/ringdroidNG/soundfile/WAVHeader.kt:62:16 The value changed at 'offset++' is never used
+w: file:///app/app/src/main/java/com/ringdroidNG/ui/screens/EditorScreen.kt:74:48 'ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack
+
+> Task :app:compileDebugJavaWithJavac
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+
+> Task :app:hiltAggregateDepsDebug
+WARNING: [Processor] Library '/home/jules/.gradle/caches/transforms-4/268c5512181fc9999069a1571742272d/transformed/core-1.12.0-api.jar' contains references to both AndroidX and old support library. This seems like the library is partially migrated. Jetifier will try to rewrite the library anyway.
+ Example of androidX reference: 'androidx/core/os/BuildCompat'
+ Example of support library reference: 'android/support/v4/app/INotificationSideChannel$Default'
+
+> Task :app:hiltJavaCompileDebug
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: /app/app/build/generated/hilt/component_sources/debug/com/ringdroidNG/Hilt_RingdroidApplication.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+
+> Task :app:processDebugJavaRes
+> Task :app:transformDebugClassesWithAsm
+> Task :app:mergeDebugJavaResource
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+BUILD SUCCESSFUL in 44s
+37 actionable tasks: 13 executed, 24 up-to-date
