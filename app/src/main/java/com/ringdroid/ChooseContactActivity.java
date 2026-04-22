@@ -185,9 +185,11 @@ public class ChooseContactActivity
     @Override
     public Loader<Cursor> onCreateLoader(int id, Bundle args) {
         String selection = null;
+        String[] selectionArgs = null;
         String filter = args != null ? args.getString("filter") : null;
         if (filter != null && filter.length() > 0) {
-            selection = "(DISPLAY_NAME LIKE \"%" + filter + "%\")";
+            selection = "(DISPLAY_NAME LIKE ?)";
+            selectionArgs = new String[] {"%" + filter + "%"};
         }
         return new CursorLoader(
                 this,
@@ -200,7 +202,7 @@ public class ChooseContactActivity
                         Contacts.STARRED,
                         Contacts.TIMES_CONTACTED },
                 selection,
-                null,
+                selectionArgs,
                 "STARRED DESC, " +
                 "TIMES_CONTACTED DESC, " +
                 "LAST_TIME_CONTACTED DESC, " +

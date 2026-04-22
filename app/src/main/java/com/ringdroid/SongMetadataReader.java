@@ -61,8 +61,8 @@ public class SongMetadataReader {
             c = mActivity.getContentResolver().query(
                 makeGenreUri(genreId),
                 new String[] { MediaStore.Audio.Media.DATA },
-                MediaStore.Audio.Media.DATA + " LIKE \"" + mFilename + "\"",
-                null, null);
+                MediaStore.Audio.Media.DATA + " LIKE ?",
+                new String[] { mFilename }, null);
             if (c.getCount() != 0) {
                 mGenre = genreIdMap.get(genreId);
                 break;
@@ -81,8 +81,8 @@ public class SongMetadataReader {
                 MediaStore.Audio.Media.ALBUM,
                 MediaStore.Audio.Media.YEAR,
                 MediaStore.Audio.Media.DATA },
-            MediaStore.Audio.Media.DATA + " LIKE \"" + mFilename + "\"",
-            null, null);
+            MediaStore.Audio.Media.DATA + " LIKE ?",
+            new String[] { mFilename }, null);
         if (c.getCount() == 0) {
             mTitle = getBasename(mFilename);
             mArtist = "";
