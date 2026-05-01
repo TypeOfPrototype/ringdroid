@@ -1142,29 +1142,26 @@ public class RingdroidEditActivity extends Activity
     }
 
     private String makeRingtoneFilename(CharSequence title, String extension) {
-        String subdir;
-        String externalRootDir = Environment.getExternalStorageDirectory().getPath();
-        if (!externalRootDir.endsWith("/")) {
-            externalRootDir += "/";
-        }
+        String parentdir;
         switch(mNewFileKind) {
         default:
         case FileSaveDialog.FILE_KIND_MUSIC:
-            // TODO(nfaralli): can directly use Environment.getExternalStoragePublicDirectory(
-            // Environment.DIRECTORY_MUSIC).getPath() instead
-            subdir = "media/audio/music/";
+            parentdir = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_MUSIC).getPath();
             break;
         case FileSaveDialog.FILE_KIND_ALARM:
-            subdir = "media/audio/alarms/";
+            parentdir = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_ALARMS).getPath();
             break;
         case FileSaveDialog.FILE_KIND_NOTIFICATION:
-            subdir = "media/audio/notifications/";
+            parentdir = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_NOTIFICATIONS).getPath();
             break;
         case FileSaveDialog.FILE_KIND_RINGTONE:
-            subdir = "media/audio/ringtones/";
+            parentdir = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_RINGTONES).getPath();
             break;
         }
-        String parentdir = externalRootDir + subdir;
 
         // Create the parent directory
         File parentDirFile = new File(parentdir);
@@ -1173,7 +1170,12 @@ public class RingdroidEditActivity extends Activity
         // If we can't write to that special path, try just writing
         // directly to the sdcard
         if (!parentDirFile.isDirectory()) {
-            parentdir = externalRootDir;
+            parentdir = Environment.getExternalStorageDirectory().getPath();
+        }
+
+        // Ensure the path ends with a slash
+        if (!parentdir.endsWith("/")) {
+            parentdir += "/";
         }
 
         // Turn the title into a filename
