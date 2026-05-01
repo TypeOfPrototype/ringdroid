@@ -1142,38 +1142,47 @@ public class RingdroidEditActivity extends Activity
     }
 
     private String makeRingtoneFilename(CharSequence title, String extension) {
-        String subdir;
         String externalRootDir = Environment.getExternalStorageDirectory().getPath();
         if (!externalRootDir.endsWith("/")) {
             externalRootDir += "/";
         }
+
+        File parentDirFile;
         switch(mNewFileKind) {
         default:
         case FileSaveDialog.FILE_KIND_MUSIC:
-            // TODO(nfaralli): can directly use Environment.getExternalStoragePublicDirectory(
-            // Environment.DIRECTORY_MUSIC).getPath() instead
-            subdir = "media/audio/music/";
+            parentDirFile = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_MUSIC);
             break;
         case FileSaveDialog.FILE_KIND_ALARM:
-            subdir = "media/audio/alarms/";
+            parentDirFile = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_ALARMS);
             break;
         case FileSaveDialog.FILE_KIND_NOTIFICATION:
-            subdir = "media/audio/notifications/";
+            parentDirFile = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_NOTIFICATIONS);
             break;
         case FileSaveDialog.FILE_KIND_RINGTONE:
-            subdir = "media/audio/ringtones/";
+            parentDirFile = Environment.getExternalStoragePublicDirectory(
+                Environment.DIRECTORY_RINGTONES);
             break;
         }
-        String parentdir = externalRootDir + subdir;
 
         // Create the parent directory
-        File parentDirFile = new File(parentdir);
         parentDirFile.mkdirs();
 
         // If we can't write to that special path, try just writing
         // directly to the sdcard
-        if (!parentDirFile.isDirectory()) {
+        String parentdir;
+        if (parentDirFile.isDirectory()) {
+            parentdir = parentDirFile.getPath();
+        } else {
             parentdir = externalRootDir;
+        }
+
+        // Ensure the path ends with a slash
+        if (!parentdir.endsWith("/")) {
+            parentdir += "/";
         }
 
         // Turn the title into a filename
