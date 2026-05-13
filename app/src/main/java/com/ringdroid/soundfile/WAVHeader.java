@@ -56,7 +56,7 @@ public class WAVHeader {
             if (insert_space) {
                 str += ' ';
             }
-            str += String.format("%02X", b);
+            str += String.format("%02X", b & 0xFF);
             count++;
         }
 
@@ -64,7 +64,7 @@ public class WAVHeader {
     }
 
     private void setHeader() {
-        byte[] header = new byte[46];
+        byte[] header = new byte[44];
         int offset = 0;
         int size;
 
